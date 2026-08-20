@@ -1,0 +1,3 @@
+# Proposta de site, não é o site oficial da clínica.
+User-agent: *
+Disallow: /
