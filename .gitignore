@@ -1,0 +1,13 @@
+node_modules/
+.next/
+out/
+.DS_Store
+*.tsbuildinfo
+next-env.d.ts
+
+# variáveis locais
+.env.local
+.env*.local
+
+# a pasta é um symlink para o template durante o desenvolvimento
+/node_modules
